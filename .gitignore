@@ -1,0 +1,14 @@
+
+# Aider Studio (auto-added)
+REPO_MAP.md
+.aider/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Logs, PIDs, junk
+*.log
+*.pid
+*.csv
